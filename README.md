@@ -2,7 +2,7 @@
 
 I'm Abraham, an IHS-Dubai student, Bug-Bounty enthusiast and an AI enthusiast.
 
-I use Ubuntu
+I use Debian
 
 I build whatever I feel like building or solving.
 
